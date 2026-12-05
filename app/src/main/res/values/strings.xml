@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">语音</string>
-    <string name="a11y_description">用于判断键盘是否弹出，在键盘上方显示一个麦克风按钮，并把识别出的文字填入当前输入框。不会读取密码栏，也不会保存或上传你在其他软件里输入的内容。</string>
-</resources>
