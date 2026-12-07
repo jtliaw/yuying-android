@@ -1,3 +1,12 @@
+<p align="center">
+<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/0744456a-98ff-4887-a97b-3d4378462f1d" />
+
+
+
+</p>
+
+
+
 # 🎤 语音（安卓版 / Android）
 
 电脑版的手机版本：悬浮麦克风自己开、自己关；点一下说话，再点一下，识别出的文字自动复制到剪贴板，自己粘贴到正在用的输入框。
